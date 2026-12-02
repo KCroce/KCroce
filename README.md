@@ -16,21 +16,6 @@
 ![Static Badge](https://img.shields.io/badge/DE-white?style=flat&logo=kde&logoColor=%231D99F3&label=KDE%20Plasma)
 <br>
 
-## 📂 GitHub Repos Summary
-
-<!-- TREE_START -->
-```bash
-.
-├── AndroidCinema
-├── Cisco-Packet-TracerV9.0.0-Project
-├── Configuracao-basica-de-um-roteador
-├── KCroce
-├── SOC-Lab-01
-├── fuwari-croce
-```
-
-<br>
-
 <img align="left" src="https://raw.githubusercontent.com/KCroce/KCroce/main/images/deb.gif">
 
 <br>
