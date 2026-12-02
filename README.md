@@ -1,13 +1,9 @@
-### Hello 👋!
-
-
-🐦‍⬛ I'm **Croce**
+🐦‍⬛
 
 🐙 Focused on infrastructure and cybersecurity.
 
 - ⚓ Sharing network protocol studies and insights on this [blog]().
 
-     
 - 📚 Creating simple tutorials focused on Linux and networking.
 
 - 🏳️ Occasionally diving into CTF challenges — take a look at [**this**](https://fuwari-croce.vercel.app/)
