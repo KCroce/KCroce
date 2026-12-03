@@ -12,8 +12,6 @@
 ![Static Badge](https://img.shields.io/badge/DE-white?style=flat&logo=kde&logoColor=%231D99F3&label=KDE%20Plasma)
 <br>
 
-<img align="left" src="https://raw.githubusercontent.com/KCroce/KCroce/main/images/deb.gif">
-
 <br>
 <br>
 <br>
